@@ -1,13 +1,13 @@
 Para poder compilarlo, bastará con descargar el repositorio. Luego ejecutar make con los siguientes argumentos:
 
-## Compila todo
-make
+### Compila todo
+`make`
 
-## Compila solo cliente
-make cliente
+### Compila solo cliente
+`make cliente`
 
-## Compila solo servidor
-make servidor
+### Compila solo servidor
+`make servidor`
 
-## Borrar ejecutables anteriores
-make clean
+### Borrar ejecutables anteriores
+`make clean`
