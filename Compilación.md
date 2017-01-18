@@ -1,6 +1,3 @@
-# Compilación:
-***
-
 Para poder compilarlo, bastará con descargar el repositorio. Luego ejecutar make con los siguientes argumentos:
 
 ## Compila todo
